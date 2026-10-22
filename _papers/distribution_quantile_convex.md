@@ -6,4 +6,5 @@ topics:
 - dro
 order: 10
 coauthors: Jianjun Gao, Zhen Wang, and Yang Zhang* 
+paper_url: https://arxiv.org/abs/2610.29652
 ---
