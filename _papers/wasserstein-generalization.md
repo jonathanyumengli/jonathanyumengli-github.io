@@ -8,4 +8,5 @@ topics:
 - ai
 citation: 72(7), 6104-6119
 coauthors: Qinyu Wu* and Tiantian Mao
+paper_url: "https://doi.org/10.1287/mnsc.2023.03895"
 ---

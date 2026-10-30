@@ -8,4 +8,5 @@ topics:
 - finance
 citation: 56(1), 131–164
 coauthors: Roy H. Kwon
+paper_url: "https://doi.org/10.1007/s10898-012-9969-1"
 ---

@@ -8,4 +8,5 @@ topics:
 - risk
 citation: 73(2), 969–985
 coauthors: Jun Cai and Tiantian Mao
+paper_url: "https://doi.org/10.1287/opre.2020.0685"
 ---

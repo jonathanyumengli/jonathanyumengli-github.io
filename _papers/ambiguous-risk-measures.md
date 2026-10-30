@@ -8,4 +8,5 @@ topics:
 - finance
 citation: 64(1), 327–344
 coauthors: Erick Delage
+paper_url: "https://doi.org/10.1287/mnsc.2016.2593"
 ---

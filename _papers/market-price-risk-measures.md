@@ -8,4 +8,5 @@ topics:
 - risk
 citation: 40(2), 128–133
 coauthors: Roy H. Kwon
+paper_url: "https://doi.org/10.1016/j.orl.2011.12.006"
 ---
