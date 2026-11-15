@@ -8,5 +8,5 @@ topics:
 - risk
 order: 40
 coauthors: Saeed Asadi*
-paper_url: https://arxiv.org/abs/2603.08553
+paper_url: https://dl.acm.org/doi/10.1145/3858063.3858817
 ---
