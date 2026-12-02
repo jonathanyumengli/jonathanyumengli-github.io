@@ -1,9 +1,10 @@
 ---
-title: 'A general Wasserstein framework for data‑driven distributionally robust optimization: tractability and applications'
-status: working
+title: 'Coherent Wasserstein Transport: A New Approach to Distributionally Robust Optimization'
+status: accepted
+journal: Operations Research
+year: 2026
 topics:
 - dro
-order: 100
 coauthors: Tiantian Mao
 paper_url: https://arxiv.org/abs/2207.09403
 ---

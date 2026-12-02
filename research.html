@@ -17,15 +17,24 @@ description: Papers by Jonathan Yu-Meng Li on generative AI, distributionally ro
   </div>
 </div>
 <p class="student-note">* indicates a student coauthor.</p>
-{% assign statuses = 'working,accepted,published' | split: ',' %}
-{% for status in statuses %}
-  {% assign papers = site.papers | where: 'status', status %}
-  {% if status == 'working' %}{% assign papers = papers | sort: 'order' %}{% else %}{% assign papers = papers | sort: 'year' | reverse %}{% endif %}
-  {% if papers.size > 0 %}
-  <section class="paper-group" data-paper-group="{{ status }}" aria-labelledby="{% if status == 'working' %}working-papers{% elsif status == 'accepted' %}accepted-papers{% else %}publications{% endif %}">
-    <h2 id="{% if status == 'working' %}working-papers{% elsif status == 'accepted' %}accepted-papers{% else %}publications{% endif %}">{% if status == 'working' %}Working papers{% elsif status == 'accepted' %}Accepted / forthcoming{% else %}Publications{% endif %}</h2>
-    {% for paper in papers %}{% include paper.html paper=paper %}{% endfor %}
-  </section>
+{% assign working = site.papers | where: 'status', 'working' | sort: 'order' %}
+{% if working.size > 0 %}
+<section class="paper-group" data-paper-group="working" aria-labelledby="working-papers">
+  <h2 id="working-papers">Working papers</h2>
+  {% for paper in working %}{% include paper.html paper=paper %}{% endfor %}
+</section>
+{% endif %}
+{% assign accepted = site.papers | where: 'status', 'accepted' | sort: 'year' | reverse %}
+{% assign published = site.papers | where: 'status', 'published' | sort: 'year' | reverse %}
+{% if accepted.size > 0 or published.size > 0 %}
+<section class="paper-group" data-paper-group="published" aria-labelledby="publications">
+  <h2 id="publications">Publications</h2>
+  {% if accepted.size > 0 %}
+  <div id="accepted-papers">
+    {% for paper in accepted %}{% include paper.html paper=paper %}{% endfor %}
+  </div>
   {% endif %}
-{% endfor %}
+  {% for paper in published %}{% include paper.html paper=paper %}{% endfor %}
+</section>
+{% endif %}
 <div id="no-papers" class="empty-state" hidden><p>No papers match this topic and status.</p><button class="plain-button" type="button" id="clear-filters">Show all papers</button></div>

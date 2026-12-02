@@ -43,7 +43,7 @@ journal: "Journal name"
 year: 2027
 ```
 
-It automatically moves into **Accepted / forthcoming**. Its topics, authors, and links remain intact. Do not create a second copy.
+It appears at the top of **Publications** with the **Accepted / forthcoming** status. Use the acceptance year for `year`. Its topics, authors, and links remain intact. Do not create a second copy.
 
 ### When a paper is published
 
@@ -56,7 +56,7 @@ year: 2027
 citation: "12(3), 100–120"
 ```
 
-It moves into **Publications**, sorted by year, newest first. `citation` is optional until volume, issue, and pages are available. A preprint URL may remain in `paper_url`, or it can be replaced with the final paper URL.
+It appears below forthcoming papers in **Publications**, sorted by publication year, newest first. `citation` is optional until volume, issue, and pages are available. A preprint URL may remain in `paper_url`, or it can be replaced with the final paper URL.
 
 ### Optional paper details
 
