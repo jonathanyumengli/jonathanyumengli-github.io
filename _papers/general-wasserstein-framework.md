@@ -1,5 +1,5 @@
 ---
-title: 'Coherent Wasserstein Transport: A New Approach to Distributionally Robust Optimization'
+title: 'Coherent Wasserstein transport: a new approach to distributionally robust optimization'
 status: accepted
 journal: Operations Research
 year: 2026
